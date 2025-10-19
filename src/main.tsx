@@ -1,11 +1,10 @@
-import React from 'react';
-import { createRoot } from 'react-dom/client';
-import App from './App';
+import React from "react";
+import ReactDOM from "react-dom/client";
+import Itproger from "./pages/itproger/Itproger";
+import "./pages/itproger/style.css";
 
-const container = document.getElementById('root');
-const root = createRoot(container!);
-root.render(
-  // <React.StrictMode>
-    <App />
-  // </React.StrictMode>
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <Itproger />
+  </React.StrictMode>
 );

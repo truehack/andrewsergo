@@ -1,18 +1,16 @@
-/// <reference types="vitest" />
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
 
-import legacy from '@vitejs/plugin-legacy'
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
-
-// https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [
-    react(),
-    legacy()
-  ],
-  test: {
-    globals: true,
-    environment: 'jsdom',
-    setupFiles: './src/setupTests.ts',
-  }
-})
+  plugins: [react()],
+  base: "./", // важно для Android — делает пути относительными
+  build: {
+    outDir: "dist",
+  },
+  server: {
+    host: true,
+    port: 5173,
+    plugins: [react()]
+  },
+});
+

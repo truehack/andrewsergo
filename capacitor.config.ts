@@ -1,11 +1,12 @@
-import { CapacitorConfig } from '@capacitor/cli';
+import { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: 'io.ionic.starter',
-  appName: 'myApp',
-  webDir: 'dist',          // обязательно папка dist
-  bundledWebRuntime: false // оставь false
+  appId: "io.ionic.starter",
+  appName: "UmnyLekar",
+  webDir: "dist",
+  bundledWebRuntime: false,
 };
 
 export default config;
+
 

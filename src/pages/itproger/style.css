@@ -1,0 +1,78 @@
+body, html, #root, ion-app, ion-page {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url('/images/your-background.jpg');
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.itproger-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.green-block {
+  background: #00BFA5;
+  height: 60px;
+  border-radius: 0 0 20px 20px;
+}
+
+.medicines-list {
+  margin: 20px;
+}
+
+.medicine-item {
+  padding: 10px;
+  background: #c0fff9;
+  margin-bottom: 5px;
+  border-radius: 10px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background: #00BFA5;
+  padding: 10px 0;
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  color: black;
+  font-weight: bold;
+}
+
+.modal {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.5);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
